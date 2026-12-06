@@ -74,6 +74,13 @@
   .note a { color:var(--text); }
   .chips { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 22px; }
   .chip { font-size:13px; padding:6px 12px; border-radius:99px; background:var(--card); border:1px solid var(--line); color:var(--muted); }
+  .chip { font-weight:600; color:#fff; border-color:transparent; }
+  .chip.yt { background:#FF0000; }
+  .chip.tt { background:#010101; border-color:#25F4EE; box-shadow:2px 2px 0 #FE2C55; }
+  .chip.ig { background:linear-gradient(45deg,#FEDA75,#FA7E1E 25%,#D62976 50%,#962FBF 75%,#4F5BD5); }
+  .chip.fb { background:#1877F2; }
+  .chip.sc { background:#FFFC00; color:#000; }
+  .chip.x { background:#000; border-color:#fff3; }
 
   .phones { position:relative; height:560px; }
   .phones img { position:absolute; width:250px; border-radius:30px; border:6px solid #1f1b29; box-shadow:0 30px 60px rgba(0,0,0,.5); }
@@ -115,8 +122,8 @@
   <header class="hero">
     <div>
       <div class="chips">
-        <span class="chip">YouTube</span><span class="chip">TikTok</span><span class="chip">Instagram</span>
-        <span class="chip">Facebook</span><span class="chip">Snapchat</span><span class="chip">X (Twitter)</span>
+        <span class="chip yt">YouTube</span><span class="chip tt">TikTok</span><span class="chip ig">Instagram</span>
+        <span class="chip fb">Facebook</span><span class="chip sc">Snapchat</span><span class="chip x">X (Twitter)</span>
       </div>
       <h1>Vos vidéos préférées,<br><span>en MP4 ou MP3.</span></h1>
       <p class="lead">Kapto télécharge les vidéos en un geste, sur Android et sur Windows. Gratuit pour commencer, sans publicité, sans compte.</p>
