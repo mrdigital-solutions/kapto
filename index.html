@@ -107,6 +107,10 @@
   .plans .prem .tag { position:absolute; top:-12px; right:18px; background:linear-gradient(135deg,var(--a),var(--b)); color:#fff;
                       font-size:12px; font-weight:750; padding:4px 11px; border-radius:99px; }
   .plans + .note { text-align:center; }
+  .show { display:flex; gap:48px; align-items:center; justify-content:center; margin-top:44px; }
+  .show img { width:250px; flex:none; border-radius:30px; border:6px solid #1f1b29; box-shadow:0 30px 60px rgba(0,0,0,.5); transform:rotate(-3deg); }
+  .show h3 { font-size:22px; margin:0 0 10px; }
+  .show p { color:var(--muted); margin:0 0 12px; max-width:440px; }
   .steps { counter-reset:s; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
   .steps .card::before { counter-increment:s; content:counter(s); display:inline-grid; place-items:center; width:32px; height:32px;
     border-radius:10px; background:var(--grad); font-weight:700; margin-bottom:6px; }
@@ -121,6 +125,8 @@
     .phones { height:430px; max-width:420px; margin:0 auto; width:100%; }
     .phones img { width:190px; }
     .grid, .steps, .plans { grid-template-columns:1fr; }
+    .show { flex-direction:column; gap:28px; text-align:center; }
+    .show img { width:210px; }
   }
 </style>
 </head>
@@ -208,6 +214,14 @@
       </div>
     </div>
     <p class="note">Abonnez-vous depuis l'application (bouton 👑 Premium) : paiement sécurisé par Stripe, activation automatique, résiliation en un clic.</p>
+    <div class="show">
+      <img src="screen-playlist.webp" alt="Kapto Premium : une playlist prête à télécharger" loading="lazy">
+      <div>
+        <h3>👑 Une playlist entière, en un geste</h3>
+        <p>Collez le lien d'une playlist ou d'une chaîne : Kapto affiche toutes ses vidéos. Touchez celles que vous voulez, ou « Tout télécharger » : elles arrivent l'une après l'autre, dans la qualité et la compression choisies.</p>
+        <p>Vous avez plusieurs liens ? Collez-les d'un coup avec « Plusieurs liens ». Et tout ce que vous téléchargez reste dans l'historique : recherche, filtres, rouvrir ou retélécharger.</p>
+      </div>
+    </div>
   </section>
 
   <section>
