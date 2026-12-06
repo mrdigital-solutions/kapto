@@ -95,6 +95,18 @@
   .card h3 { margin:10px 0 6px; font-size:17px; }
   .card p { margin:0; color:var(--muted); font-size:14.5px; }
 
+  .plans { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .plans .card h3 { font-size:20px; margin:0 0 4px; }
+  .plans .price { color:var(--muted); font-size:14px; margin:0 0 14px; }
+  .plans ul { list-style:none; margin:0; padding:0; display:grid; gap:9px; font-size:14.5px; }
+  .plans li { display:flex; gap:9px; line-height:1.4; }
+  .plans li::before { content:"✓"; flex:none; font-weight:800; color:#1fae67; }
+  .plans li.no { color:var(--muted); }
+  .plans li.no::before { content:"–"; color:var(--muted); }
+  .plans .prem { border:1.5px solid rgba(255,79,139,.55) !important; position:relative; }
+  .plans .prem .tag { position:absolute; top:-12px; right:18px; background:linear-gradient(135deg,var(--a),var(--b)); color:#fff;
+                      font-size:12px; font-weight:750; padding:4px 11px; border-radius:99px; }
+  .plans + .note { text-align:center; }
   .steps { counter-reset:s; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
   .steps .card::before { counter-increment:s; content:counter(s); display:inline-grid; place-items:center; width:32px; height:32px;
     border-radius:10px; background:var(--grad); font-weight:700; margin-bottom:6px; }
@@ -108,7 +120,7 @@
     .hero { grid-template-columns:1fr; padding-top:10px; }
     .phones { height:430px; max-width:420px; margin:0 auto; width:100%; }
     .phones img { width:190px; }
-    .grid, .steps { grid-template-columns:1fr; }
+    .grid, .steps, .plans { grid-template-columns:1fr; }
   }
 </style>
 </head>
@@ -162,6 +174,40 @@
       <div class="card"><h3>Choisissez le format</h3><p>Vidéo MP4 ou audio MP3, la qualité et la compression.</p></div>
       <div class="card"><h3>C'est prêt</h3><p>La vidéo arrive dans votre galerie (Vidéos/Kapto), le MP3 dans Musique/Kapto.</p></div>
     </div>
+  </section>
+
+  <section id="premium">
+    <h2>Gratuit ou Premium</h2>
+    <div class="plans">
+      <div class="card">
+        <h3>Gratuit</h3>
+        <p class="price">0 €, sans publicité, sans compte</p>
+        <ul>
+          <li>Vidéo MP4 ou audio MP3</li>
+          <li>Jusqu'en 720p</li>
+          <li>3 téléchargements, puis 1 h de pause (6 par jour)</li>
+          <li>Les 15 derniers téléchargements</li>
+          <li class="no">Qualité maximale et compression</li>
+          <li class="no">Playlists et listes de liens</li>
+          <li class="no">Historique complet</li>
+        </ul>
+      </div>
+      <div class="card prem">
+        <span class="tag">👑 Premium</span>
+        <h3>Premium</h3>
+        <p class="price">2,99 € par mois ou 19,99 € par an · sans engagement</p>
+        <ul>
+          <li><span><b>Téléchargements illimités</b>, sans attente</span></li>
+          <li><span><b>Qualité maximale</b> (1080p et plus) et <b>compression</b> qui garde la résolution</span></li>
+          <li><span><b>Playlists et comptes</b> : collez le lien d'une playlist ou d'une chaîne, choisissez les vidéos ou téléchargez tout</span></li>
+          <li><span><b>Plusieurs liens d'un coup</b> : collez une liste, Kapto les télécharge à la suite</span></li>
+          <li><span><b>Les autres vidéos d'un créateur</b>, proposées après chaque téléchargement</span></li>
+          <li><span><b>Historique complet</b> : recherche, filtres (vidéos, MP3, plateforme), rouvrir ou retélécharger</span></li>
+          <li><span><b>Un abonnement pour 3 appareils</b>, Android et Windows</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Abonnez-vous depuis l'application (bouton 👑 Premium) : paiement sécurisé par Stripe, activation automatique, résiliation en un clic.</p>
   </section>
 
   <section>
